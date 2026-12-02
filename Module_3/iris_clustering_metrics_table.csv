@@ -1,0 +1,6 @@
+;;;;
+Algorithm;Clusters Found;Noise Points;Adjusted Rand Index (ARI);Silhouette Score
+k-Means (k=3);3;0;0.6201;0.4599
+Agglomerative (k=3);3;0;0.6153;0.4467
+DBSCAN (eps=0.6);2;26;0.4706;0.4028
+;;;;
